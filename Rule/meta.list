@@ -202,7 +202,6 @@ DOMAIN-SUFFIX,oculus3d.com
 DOMAIN-SUFFIX,oculus2014.com
 DOMAIN-SUFFIX,buyoculus.com
 DOMAIN-SUFFIX,binoculus.com
-DOMAIN-SUFFIX,meta.com/quest
 DOMAIN-SUFFIX,horizon.meta.com
 DOMAIN-SUFFIX,meta-horizon.com
 DOMAIN-SUFFIX,metaquest.com
@@ -212,7 +211,6 @@ DOMAIN-SUFFIX,quest.com
 # ==================== Meta AI Glasses / Hardware / Portal ====================
 DOMAIN-SUFFIX,ray-ban.com
 DOMAIN-SUFFIX,ray-ban-meta.com
-DOMAIN-SUFFIX,meta.com/glasses
 DOMAIN-SUFFIX,facebookhardware.com
 DOMAIN-SUFFIX,facebook-portal.com
 DOMAIN-SUFFIX,portal.facebook.com
