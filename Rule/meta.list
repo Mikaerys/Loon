@@ -1,0 +1,264 @@
+# NAME: Meta
+# DESCRIPTION: Meta Platforms 旗下产品综合分流规则（按应用分组）
+# FORMAT: Loon
+# SOURCE:
+#   https://www.meta.com/technologies/
+#   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Facebook/Facebook.list
+#   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Instagram/Instagram.list
+#   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Threads/Threads.list
+#   https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Whatsapp/Whatsapp.list
+#
+# 说明：
+# 1. 本文件只负责匹配 Meta 相关域名/IP，不包含策略名；请在 Loon 中将此规则集指向你的代理策略。
+# 2. Meta 多个 App 共用 graph.facebook.com、fbcdn.net、fbsbx.com 等基础设施，
+#    因此共享基础设施分组可能同时命中多个 Meta App。
+# 3. DOMAIN-KEYWORD 仅保留产品特征明显的关键词，避免误匹配无关站点。
+
+# ==================== Facebook ====================
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,facebook.org
+DOMAIN-SUFFIX,facebook.br
+DOMAIN-SUFFIX,facebook.ca
+DOMAIN-SUFFIX,facebook.hu
+DOMAIN-SUFFIX,facebook.in
+DOMAIN-SUFFIX,facebook.nl
+DOMAIN-SUFFIX,facebook.se
+DOMAIN-SUFFIX,facebook.shop
+DOMAIN-SUFFIX,facebook.tv
+DOMAIN-SUFFIX,facebook.us
+DOMAIN-SUFFIX,facebook.wang
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fb.me
+DOMAIN-SUFFIX,facebookmail.com
+DOMAIN-SUFFIX,facebookmail.tv
+DOMAIN-SUFFIX,facebookbrand.com
+DOMAIN-SUFFIX,facebookbrand.net
+DOMAIN-SUFFIX,facebooknewsroom.com
+DOMAIN-SUFFIX,facebook-newsroom.com
+DOMAIN-SUFFIX,facebookprivacy.com
+DOMAIN-SUFFIX,facebookpay.com
+DOMAIN-SUFFIX,facebookportal.com
+DOMAIN-SUFFIX,facebook4business.com
+DOMAIN-SUFFIX,facebookads.com
+DOMAIN-SUFFIX,facebookblueprint.net
+DOMAIN-SUFFIX,facebookcareer.com
+DOMAIN-SUFFIX,fb.careers
+DOMAIN-SUFFIX,freebasics.com
+DOMAIN-SUFFIX,freebasics.net
+DOMAIN-SUFFIX,internet.org
+DOMAIN-SUFFIX,expresswifi.com
+DOMAIN-SUFFIX,workplace.com
+DOMAIN-KEYWORD,facebook
+
+# Facebook 产品/服务
+DOMAIN-SUFFIX,fb.gg
+DOMAIN-SUFFIX,gameroom.com
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,ocul.us
+DOMAIN-SUFFIX,facebooklive.com
+DOMAIN-SUFFIX,facebookdating.net
+DOMAIN-SUFFIX,facebookshop.com
+DOMAIN-SUFFIX,shopfacebook.com
+
+# ==================== Instagram ====================
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,instagram.org
+DOMAIN-SUFFIX,instagr.am
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,ig.me
+DOMAIN-SUFFIX,igcdn.com
+DOMAIN-SUFFIX,igsonar.com
+DOMAIN-SUFFIX,igtv.com
+DOMAIN-SUFFIX,oninstagram.com
+DOMAIN-SUFFIX,instagram-press.com
+DOMAIN-SUFFIX,instagram-engineering.com
+DOMAIN-SUFFIX,instagram-brand.com
+DOMAIN-KEYWORD,instagram
+
+# ==================== Threads ====================
+DOMAIN-SUFFIX,threads.net
+DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,threads.app
+DOMAIN-SUFFIX,facebookthreads.net
+DOMAIN-KEYWORD,threads
+
+# ==================== WhatsApp ====================
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-SUFFIX,whatsapp.org
+DOMAIN-SUFFIX,whatsapp.info
+DOMAIN-SUFFIX,whatsapp.biz
+DOMAIN-SUFFIX,whatsapp.cc
+DOMAIN-SUFFIX,whatsapp.tv
+DOMAIN-SUFFIX,whatsappbrand.com
+DOMAIN-SUFFIX,wa.me
+DOMAIN-SUFFIX,whatsapp-plus.info
+DOMAIN-SUFFIX,whatsapp-plus.me
+DOMAIN-SUFFIX,whatsapp-plus.net
+DOMAIN-KEYWORD,whatsapp
+
+# WhatsApp 常用 API/IP（来自公开规则源）
+DOMAIN,graph.facebook.com
+IP-CIDR,158.85.224.160/27,no-resolve
+IP-CIDR,158.85.46.128/27,no-resolve
+IP-CIDR,158.85.5.192/27,no-resolve
+IP-CIDR,173.192.222.160/27,no-resolve
+IP-CIDR,173.192.231.32/27,no-resolve
+IP-CIDR,18.194.0.0/15,no-resolve
+IP-CIDR,184.173.128.0/17,no-resolve
+IP-CIDR,208.43.122.128/27,no-resolve
+IP-CIDR,34.224.0.0/12,no-resolve
+IP-CIDR,50.22.198.204/30,no-resolve
+IP-CIDR,54.242.0.0/15,no-resolve
+
+# ==================== Messenger ====================
+DOMAIN-SUFFIX,messenger.com
+DOMAIN-SUFFIX,m.me
+DOMAIN-SUFFIX,fbmessenger.com
+DOMAIN-SUFFIX,messengerdevelopers.com
+DOMAIN-SUFFIX,messenger-inbox.com
+DOMAIN-KEYWORD,messenger
+
+# ==================== Meta AI / Muse / Llama ====================
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,llama.meta.com
+DOMAIN-SUFFIX,llama.com
+DOMAIN-SUFFIX,metaai.com
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+DOMAIN,auth.meta.com
+DOMAIN,account.meta.com
+DOMAIN,accountscenter.meta.com
+DOMAIN,accounts.meta.com
+DOMAIN,meta.graph.meta.com
+DOMAIN,developer.meta.com
+DOMAIN,imagine.meta.com
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN-KEYWORD,metaai
+DOMAIN-KEYWORD,muse
+
+# ==================== Meta Account / Pay / Verified ====================
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,meta.org
+DOMAIN-SUFFIX,meta.design
+DOMAIN-SUFFIX,meta.dev
+DOMAIN-SUFFIX,meta.video
+DOMAIN-SUFFIX,metacareers.com
+DOMAIN-SUFFIX,metacareers.com
+DOMAIN-SUFFIX,metastatus.com
+DOMAIN-SUFFIX,metapay.com
+DOMAIN-SUFFIX,facebookpay.com
+DOMAIN-SUFFIX,accountkit.com
+DOMAIN-SUFFIX,account.meta.com
+DOMAIN-SUFFIX,accountscenter.meta.com
+DOMAIN-SUFFIX,meta-verified.com
+DOMAIN-SUFFIX,atmeta.com
+DOMAIN-SUFFIX,about.meta.com
+DOMAIN-SUFFIX,aboutfacebook.com
+DOMAIN-SUFFIX,about.fb.com
+DOMAIN-SUFFIX,fb.me
+
+# ==================== Meta Business / Ads / Developers ====================
+DOMAIN-SUFFIX,business.facebook.com
+DOMAIN-SUFFIX,business.instagram.com
+DOMAIN-SUFFIX,business.whatsapp.com
+DOMAIN-SUFFIX,developers.facebook.com
+DOMAIN-SUFFIX,developers.instagram.com
+DOMAIN-SUFFIX,developers.meta.com
+DOMAIN-SUFFIX,graph.facebook.com
+DOMAIN-SUFFIX,graph.instagram.com
+DOMAIN-SUFFIX,graph-video.facebook.com
+DOMAIN-SUFFIX,b-graph.facebook.com
+DOMAIN-SUFFIX,connect.facebook.net
+DOMAIN-SUFFIX,facebookads.com
+DOMAIN-SUFFIX,facebookbusiness.com
+DOMAIN-SUFFIX,facebookmarketing.com
+DOMAIN-SUFFIX,fbmarketing.com
+DOMAIN-SUFFIX,fbrell.com
+DOMAIN-SUFFIX,fbthirdpartypixel.com
+DOMAIN-SUFFIX,fbthirdpartypixel.net
+DOMAIN-SUFFIX,atdmt.com
+DOMAIN-SUFFIX,atdmt2.com
+DOMAIN-SUFFIX,atlasdmt.com
+DOMAIN-SUFFIX,atlasonepoint.com
+DOMAIN-SUFFIX,click-url.com
+
+# ==================== Meta Quest / Oculus / Horizon ====================
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,ocul.us
+DOMAIN-SUFFIX,oculuscdn.com
+DOMAIN-SUFFIX,oculusvr.com
+DOMAIN-SUFFIX,oculusrift.com
+DOMAIN-SUFFIX,oculusconnect.com
+DOMAIN-SUFFIX,oculusforbusiness.com
+DOMAIN-SUFFIX,oculusblog.com
+DOMAIN-SUFFIX,oculusbrand.com
+DOMAIN-SUFFIX,oculus3d.com
+DOMAIN-SUFFIX,oculus2014.com
+DOMAIN-SUFFIX,buyoculus.com
+DOMAIN-SUFFIX,binoculus.com
+DOMAIN-SUFFIX,meta.com/quest
+DOMAIN-SUFFIX,horizon.meta.com
+DOMAIN-SUFFIX,meta-horizon.com
+DOMAIN-SUFFIX,metaquest.com
+DOMAIN-SUFFIX,metaquest.com
+DOMAIN-SUFFIX,quest.com
+
+# ==================== Meta AI Glasses / Hardware / Portal ====================
+DOMAIN-SUFFIX,ray-ban.com
+DOMAIN-SUFFIX,ray-ban-meta.com
+DOMAIN-SUFFIX,meta.com/glasses
+DOMAIN-SUFFIX,facebookhardware.com
+DOMAIN-SUFFIX,facebook-portal.com
+DOMAIN-SUFFIX,portal.facebook.com
+DOMAIN-SUFFIX,portal.com
+
+# ==================== Meta shared Graph / CDN / media infrastructure ====================
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbcdn.com
+DOMAIN-SUFFIX,fbcdn-a.akamaihd.net
+DOMAIN-SUFFIX,fbsbx.com
+DOMAIN-SUFFIX,fbsbx.net
+DOMAIN-SUFFIX,fbidb.io
+DOMAIN-SUFFIX,fburl.com
+DOMAIN-SUFFIX,fbreg.com
+DOMAIN-SUFFIX,fbworkmail.com
+DOMAIN-SUFFIX,fbinc.com
+DOMAIN-SUFFIX,fbinfer.com
+DOMAIN-SUFFIX,fblitho.com
+DOMAIN-SUFFIX,fbinnovation.com
+DOMAIN-SUFFIX,fbredex.com
+DOMAIN-SUFFIX,fbhome.com
+DOMAIN-SUFFIX,fbfeedback.com
+DOMAIN-SUFFIX,facebookconnect.com
+DOMAIN-SUFFIX,ogp.me
+DOMAIN-SUFFIX,opengraphprotocol.com
+DOMAIN-SUFFIX,opengraphprotocol.org
+DOMAIN-SUFFIX,mcrouter.net
+DOMAIN-SUFFIX,mcrouter.org
+DOMAIN-SUFFIX,parse.com
+DOMAIN-SUFFIX,redkix.com
+DOMAIN-SUFFIX,toplayerserver.com
+DOMAIN-SUFFIX,freeb.com
+DOMAIN-SUFFIX,freebs.com
+
+# Meta shared service endpoints
+DOMAIN,edge-star-mini-shv-01-ord5.facebook.com
+DOMAIN,edge-star-shv-01-ord5.facebook.com
+DOMAIN,star.c10r.facebook.com
+DOMAIN,star-mini.c10r.facebook.com
+DOMAIN,api.facebook.com
+DOMAIN,api.instagram.com
+DOMAIN,api.whatsapp.com
+DOMAIN,static.xx.fbcdn.net
+DOMAIN,scontent.xx.fbcdn.net
+DOMAIN,video.xx.fbcdn.net
+DOMAIN,lookaside.fbsbx.com
+DOMAIN,lookaside.facebook.com
+DOMAIN,external.xx.fbcdn.net
+DOMAIN,video-cdg2-1.xx.fbcdn.net
